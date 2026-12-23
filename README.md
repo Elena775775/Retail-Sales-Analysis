@@ -103,3 +103,20 @@ These customers are the most valuable to the company, and their contribution to 
   <img src="Знімок%20екрана%202026-12-23%20135828.png" alt="Top 10 Customers" width="800">
 </p>
 
+## 3. What is the total number of units sold for each product, and which products are the most popular?
+
+The highest number of units sold was recorded for the following products:
+
+Product B: 26,346 units
+
+Product A: 26,265 units
+
+Product D: 13,570 units
+
+Product C: 13,473 units
+
+Products B and A are the most popular among customers. Their high sales volumes may indicate their high quality, competitive pricing, or successful marketing strategies.
+<p align="center">
+  <img src="Знімок%20екрана%202026-12-23%20140509.png" alt="Quantity Sold by Product" width="800">
+</p>
+
