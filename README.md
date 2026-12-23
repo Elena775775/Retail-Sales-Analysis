@@ -74,3 +74,29 @@ For a more in-depth analysis, I suggest continuing to monitor sales over time.
   <img src="Знімок%20екрана%202026-12-23%20132506.png" alt="Monthly Revenue by Category" width="800">
 </p>
 
+### 2. Who are the top 10 customers who spent the most money during the analyzed period?
+
+The top customers who spent the most money during the analyzed period are:
+
+            Tina Thompson: $6,120.00
+
+            William Carroll: $5,100.00
+
+            Patricia Garcia: $4,630.00
+
+            Robert Fox: $4,470.00
+
+            Alex Williamson: $4,390.00
+
+            Sean Galloway: $4,230.00
+
+            Ian Perkins: $3,940.00
+
+            Amanda Bowers: $3,820.00
+
+            Barbara Hamilton: $3,720.00
+ 
+            Christie Smith: $3,640.00
+
+These customers are the most valuable to the company, and their contribution to total sales is significant. Their high spending may indicate their loyalty to and satisfaction with the company's products.
+
