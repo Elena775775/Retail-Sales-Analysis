@@ -158,3 +158,17 @@ The highest sales figures on Wednesday and Friday may indicate specific consumer
 <p align="center">
   <img src="Знімок%20екрана%202026-12-23%20142318.png" alt="Sales by Day of Week" width="500">
 </p>
+
+## General Conclusions
+
+The analysis of sales data for 2023 revealed the following:
+
+The total monthly sales across categories show a relatively stable trend, especially in Category 1. In Category 2, we can observe noticeable fluctuations that should be investigated in more detail.
+
+The most popular products are Product B and Product A, which have the highest number of units sold.
+
+The average selling price in Category 2 is significantly higher than in Category 1, approximately 2.3 times higher.
+
+The most popular days for sales are Wednesday and Friday, which may indicate specific consumer habits and the presence of promotional offers on these days. It is recommended to compare the overall results with sales data for each individual product.
+
+These findings can be used for further marketing strategy planning and sales optimization.
