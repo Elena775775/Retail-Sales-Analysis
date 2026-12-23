@@ -1,39 +1,66 @@
-# Retail-Sales-Analysis
-Retail Sales Analysis using PostgreSQL, SQL and Power BI
-Retail Sales Analysis (2023)
+# 📊 Retail Sales Analysis | 2023
 
-Project Overview
+<p align="center">
+  An Exploratory Analysis of Retail Sales Performance
+</p>
 
-This project analyzes retail sales data for 2023 using PostgreSQL, SQL and Power BI.
+---
 
-The main objective is to identify sales trends, evaluate product performance, analyze customer spending and examine sales patterns across different days of the week.
+## 🎯 Project Overview
 
-Tools and Technologies
+This project explores retail sales data for 2023 to identify key business trends, evaluate product performance and understand customer purchasing behavior.
 
-PostgreSQL — database management.
+The analysis focuses on five key business questions, supported by SQL queries and an interactive Power BI dashboard.
 
-SQL — data analysis and querying.
+## 🛠️ Tools & Technologies
 
-pgAdmin 4 — database administration and query execution.
+| Tool | Purpose |
+|:---|:---|
+| PostgreSQL | Database management |
+| SQL | Data extraction and analysis |
+| pgAdmin 4 | Database administration and query execution |
+| Microsoft Power BI | Data visualization and dashboard development |
 
-Microsoft Power BI — data visualization and dashboard development.
+## 📁 Dataset
 
-Dataset
+The analysis is based on the `combined_sales_data` dataset.
 
-The analysis uses the combined_sales_data dataset, containing 10,000 records from 2023.
+| Dataset Information | Details |
+|:---|:---|
+| Reporting period | January – December 2023 |
+| Total records | 10,000 |
+| Product categories | 2 |
+| Unique products | 4 |
+| Data structure | Single consolidated table |
 
-The dataset combines sales and product information in a single table, including order details, product names, categories, quantities, prices, dates and customer information.
+The dataset contains order details, product names, categories, quantities, prices, order dates and customer information.
 
-Business Questions
+*Note: The provided dataset combines sales and product information in one table.*
 
-The analysis addresses five key questions:
+## 🔍 Business Questions
 
-What are the monthly sales trends for each product category?
+The project addresses five analytical questions:
+
+**01. Monthly Sales Trends**
+
+How do monthly sales revenues vary across the two product categories?
+
+**02. Customer Analysis**
 
 Who are the top 10 customers by total spending?
 
-What is the total quantity sold for each product?
+**03. Product Performance**
+
+What is the total quantity sold for each product, and which products are the most popular?
+
+**04. Pricing Analysis**
 
 What is the average selling price for each product category?
 
-Which days of the week have the highest sales volume?
+**05. Sales by Day of Week**
+
+Which days of the week generate the highest sales volume?
+
+---
+
+*The following sections present the analysis results, visualizations and key findings.*
