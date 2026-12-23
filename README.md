@@ -119,4 +119,17 @@ Products B and A are the most popular among customers. Their high sales volumes 
 <p align="center">
   <img src="Знімок%20екрана%202026-12-23%20140509.png" alt="Quantity Sold by Product" width="800">
 </p>
+## 4. What is the average selling price for each product category?
 
+The average selling price for each product category is as follows:
+
+Category 1: $15.00
+
+Category 2: $35.02
+
+This indicates that products in Category 2 are more expensive compared to products in Category 1. The higher average price in Category 2 may be due to better product quality or its market positioning.
+
+Chart showing the average selling price for each product category:
+<p align="center">
+  <img src="Знімок%20екрана%202026-12-23%20141825.png" alt="Average Selling Price by Category" width="400">
+</p>
