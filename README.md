@@ -63,16 +63,13 @@ Which days of the week generate the highest sales volume?
 
 ## 📈 1. What are the monthly sales revenues for each category, and what trends can be observed?
 
-The monthly sales revenue analysis shows differences in the performance of the two product categories throughout 2023.
+Based on the data analysis, the total sales across different categories for each month are presented in the table and chart.
 
-**Category 1** demonstrated relatively stable monthly revenue, ranging from approximately $62K to $73K. Its highest revenue was recorded in June.
+As we can see, sales of Category 1 products are more stable, with a slight increase from April to June, which may indicate some seasonality.
 
-**Category 2** showed greater fluctuations, with monthly revenue ranging from approximately $68K to $94K. The highest value was recorded in January, followed by another noticeable increase in September.
+Sales of Category 2 products are more volatile. This may indicate unsuccessful marketing campaigns or fluctuations in demand for these products during certain months.
 
-Overall, Category 2 generated higher monthly revenue than Category 1 throughout the year. Both categories experienced month-to-month fluctuations, indicating changes in sales performance over the reporting period.
-
-Further analysis could help identify the factors behind these variations.
-
+For a more in-depth analysis, I suggest continuing to monitor sales over time.
 <p align="center">
   <img src="Знімок%20екрана%202026-12-23%20132506.png" alt="Monthly Revenue by Category" width="800">
 </p>
