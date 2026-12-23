@@ -71,7 +71,7 @@ Sales of Category 2 products are more volatile. This may indicate unsuccessful m
 
 For a more in-depth analysis, I suggest continuing to monitor sales over time.
 <p align="center">
-  <img src="Знімок%20екрана%202026-12-23%20132506.png" alt="Monthly Revenue by Category" width="800">
+  <img src="Знімок%20екрана%202026-12-23%20132506.png" alt="Monthly Revenue by Category" width="500">
 </p>
 
 ### 2. Who are the top 10 customers who spent the most money during the analyzed period?
@@ -100,7 +100,7 @@ The top customers who spent the most money during the analyzed period are:
 
 These customers are the most valuable to the company, and their contribution to total sales is significant. Their high spending may indicate their loyalty to and satisfaction with the company's products.
 <p align="center">
-  <img src="Знімок%20екрана%202026-12-23%20135828.png" alt="Top 10 Customers" width="800">
+  <img src="Знімок%20екрана%202026-12-23%20135828.png" alt="Top 10 Customers" width="600">
 </p>
 
 ## 3. What is the total number of units sold for each product, and which products are the most popular?
@@ -117,8 +117,9 @@ Product C: 13,473 units
 
 Products B and A are the most popular among customers. Their high sales volumes may indicate their high quality, competitive pricing, or successful marketing strategies.
 <p align="center">
-  <img src="Знімок%20екрана%202026-12-23%20140509.png" alt="Quantity Sold by Product" width="800">
+  <img src="Знімок%20екрана%202026-12-23%20140509.png" alt="Sales by Product" width="400">
 </p>
+
 ## 4. What is the average selling price for each product category?
 
 The average selling price for each product category is as follows:
@@ -131,5 +132,29 @@ This indicates that products in Category 2 are more expensive compared to produc
 
 Chart showing the average selling price for each product category:
 <p align="center">
-  <img src="Знімок%20екрана%202026-12-23%20141825.png" alt="Average Selling Price by Category" width="400">
+  <img src="Знімок%20екрана%202026-12-23%20141047.png" alt="Average Selling Price by Category" width="200">
+</p>
+
+## 5. Which Days of the Week Have the Highest Sales?
+
+Based on the analysis of sales data, the most popular days of the week are:
+
+Wednesday: 11,790 units
+
+Friday: 11,668 units
+
+Monday: 11,646 units
+
+Thursday: 11,419 units
+
+Tuesday: 11,289 units
+
+Sunday: 10,998 units
+
+Saturday: 10,844 units
+
+The highest sales figures on Wednesday and Friday may indicate specific consumer habits or promotional offers on these days. It is also worth examining these figures separately for each product.
+
+<p align="center">
+  <img src="Знімок%20екрана%202026-12-23%20142318.png" alt="Sales by Day of Week" width="500">
 </p>
