@@ -99,4 +99,7 @@ The top customers who spent the most money during the analyzed period are:
             Christie Smith: $3,640.00
 
 These customers are the most valuable to the company, and their contribution to total sales is significant. Their high spending may indicate their loyalty to and satisfaction with the company's products.
+<p align="center">
+  <img src="Знімок%20екрана%202026-12-23%20135828.png" alt="Top 10 Customers" width="800">
+</p>
 
