@@ -73,5 +73,7 @@ Overall, Category 2 generated higher monthly revenue than Category 1 throughout 
 
 Further analysis could help identify the factors behind these variations.
 
-**Visualization: Monthly Revenue by Category**
+<p align="center">
+  <img src="Знімок%20екрана%202026-12-23%20132506.png" alt="Monthly Revenue by Category" width="800">
+</p>
 
